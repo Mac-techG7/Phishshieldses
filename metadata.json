@@ -1,0 +1,6 @@
+{
+  "name": "PhishShield",
+  "description": "AI-assisted phishing awareness, behavioural learning, and authorised phishing simulation SaaS for individuals and organisations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
